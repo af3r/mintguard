@@ -1,0 +1,8 @@
+UI loads, title: 🛡️ MintGuard — Solana Token Due-Diligence Agent
+invalid mint error shown: True
+exception after scan: []
+dataframes: 1
+              Token        Mint  Safety score   Verdict Top pool reserve  Red flags                    Top flag
+ TwoStrangers (TWO) 7jHGjf…pump          47.0 HIGH RISK          $105.4K          5 Top pool liquidity moderate
+Quantum Pepe (QEPE) A5uLjx…5AaL          50.0 HIGH RISK           $54.9K          4      Top pool liquidity low
+          bob (bob) A3H3i6…XqnD          40.0 HIGH RISK           $24.4K          5      Top pool liquidity low
