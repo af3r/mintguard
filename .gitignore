@@ -1,0 +1,13 @@
+.env
+*.key
+*.pem
+*api_key*
+*secret*
+__pycache__/
+*.pyc
+.venv/
+venv/
+cache/
+.streamlit/secrets.toml
+.DS_Store
+.secrets/
