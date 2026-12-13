@@ -4,18 +4,19 @@
 - **Safety score:** **40.0 / 100 — HIGH RISK**
 - **Generated (UTC):** 2026-12-12 01:29
 - **Data sources:** CoinGecko API (unavailable), GeckoTerminal/CoinGecko on-chain (cache), Solana RPC read-only (live)
+- *Note: "CoinGecko API (unavailable)" on a fresh launch means the token isn't indexed as a CoinGecko coin yet, so the report falls back to CoinGecko on-chain (GeckoTerminal) data — by design, not a failure.*
 
 ## Market snapshot (CoinGecko)
-- Price: $0.0001884297712
+- Price: $0.00018843
 - Market cap: $n/a
-- FDV: $185187.955804344
-- 24h volume (GeckoTerminal): $4494487.16163993
+- FDV: $185,188
+- 24h volume (GeckoTerminal): $4,494,487
 
 ## Liquidity (GeckoTerminal pools)
 - Top pool: `1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH` (MOONCAT / WBTC)
 - Reserve: $43293.0966
 - Pool created: 2026-12-11T01:02:09Z
-- 24h volume: $3239179.26007315
+- 24h volume: $3,239,179
 
 ## On-chain authorities (Solana RPC, read-only)
 - Mint authority: null (renounced)
