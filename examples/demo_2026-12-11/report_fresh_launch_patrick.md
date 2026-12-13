@@ -4,18 +4,19 @@
 - **Safety score:** **40.0 / 100 — HIGH RISK**
 - **Generated (UTC):** 2026-12-11 02:01
 - **Data sources:** CoinGecko API (unavailable), GeckoTerminal/CoinGecko on-chain (live), Solana RPC read-only (live)
+- *Note: "CoinGecko API (unavailable)" on a fresh launch means the token isn't indexed as a CoinGecko coin yet, so the report falls back to CoinGecko on-chain (GeckoTerminal) data — by design, not a failure.*
 
 ## Market snapshot (CoinGecko)
-- Price: $0.000002645442801
+- Price: $2.64544e-06
 - Market cap: $n/a
-- FDV: $2645.4428009283
-- 24h volume (GeckoTerminal): $474.5674399932
+- FDV: $2,645
+- 24h volume (GeckoTerminal): $474.57
 
 ## Liquidity (GeckoTerminal pools)
 - Top pool: `8GEjFiLNZKSnbAWnMim9VHbYvo9K47W8U7brMXSmNV7J` (PATRICK / SOL)
 - Reserve: $1921.4405
 - Pool created: 2026-12-11T01:55:17Z
-- 24h volume: $644.0372408256
+- 24h volume: $644.04
 
 ## On-chain authorities (Solana RPC, read-only)
 - Mint authority: null (renounced)

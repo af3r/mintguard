@@ -6,16 +6,16 @@
 - **Data sources:** CoinGecko API (live), GeckoTerminal/CoinGecko on-chain (cache), Solana RPC read-only (live)
 
 ## Market snapshot (CoinGecko)
-- Price: $58.3711784512
-- Market cap: $820328291.118335
-- FDV: $819818650.695558
-- 24h volume (GeckoTerminal): $2099378934.90847
+- Price: $58.37
+- Market cap: $820,328,291
+- FDV: $819,818,651
+- 24h volume (GeckoTerminal): $2,099,378,935
 
 ## Liquidity (GeckoTerminal pools)
 - Top pool: `Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE` (SOL / USDC)
 - Reserve: $14217471.9127
 - Pool created: 2026-05-01T00:00:06Z
-- 24h volume: $63830270.6317882
+- 24h volume: $63,830,271
 
 ## On-chain authorities (Solana RPC, read-only)
 - Mint authority: null (renounced)
